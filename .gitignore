@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.env
+.venv
+venv/
+.env*/
+.pytest_cache/
+.cache/
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# Jupyter/VSCode
+.ipynb_checkpoints/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+/data/
+!data/README.md
+
+# Outputs (analysis exports)
+/outputs/
+!outputs/README.md
+
+# Logs
+logs/
+*.log
+
+# Build
+build/
+dist/
+
+# Coverage
+.coverage
+htmlcov/
+
